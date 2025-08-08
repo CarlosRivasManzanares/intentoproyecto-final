@@ -5,3 +5,10 @@
 /** Reescribir colores */
 
 /** Productos */
+
+span {
+    color:#037bc0;
+}
+ul {
+    flex-direction: row;
+}
